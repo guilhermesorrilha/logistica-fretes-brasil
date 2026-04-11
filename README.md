@@ -1,5 +1,13 @@
 # Sistema de Simulação de Fretes e Entregas - Logística Brasil
 
+## Integrantes do Grupo
+
+- Kevin Carvalho — RM 561459  
+- Luiz Antonio — RM 562142  
+- Nicolas Barnabe — RM 561997  
+- Yan Breno — RM 566412  
+- Guilherme Sorrilha — RM 563825
+
 ## Descrição
 Sistema em Python que simula a priorização de cargas para despacho, considerando custo, prazo e criticidade (perecibilidade). Desenvolvido como checkpoint da disciplina, utilizando estruturas de dados fundamentais.
 
